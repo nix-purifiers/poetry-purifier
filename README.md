@@ -2,8 +2,7 @@
 
 poetry-purifier keeps Poetry's development workflow on locked,
 Nix-resolved dependencies. Use the normal build and test commands in your
-working tree; building the project itself in the Nix sandbox is an
-optional next step.
+working tree.
 
 Poetry still installs, builds, tests and publishes the project.
 `poetry.lock` already records the name, version and hash of every file
